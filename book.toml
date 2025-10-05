@@ -1,0 +1,12 @@
+[book]
+authors = ["James"]
+language = "en"
+src = "src"
+title = "The International College Cookbook"
+
+[output.html]
+no-section-label = true
+mathjax-support = true
+fold.enable = true
+fold.level = 0
+default-theme = "Light"
